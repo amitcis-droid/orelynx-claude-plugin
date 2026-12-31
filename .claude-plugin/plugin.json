@@ -1,0 +1,11 @@
+{
+  "name": "orelynx",
+  "displayName": "OreLynx",
+  "version": "1.0.0",
+  "description": "Audit exploration sample chain-of-custody and QA/QC logs, organize mining tenure and HSE/ESG obligations, and build operational readiness scorecards using OreLynx evidence-first workflows.",
+  "author": {
+    "name": "OreLynx",
+    "url": "https://www.orelynx.com"
+  },
+  "license": "MIT"
+}
