@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orelynx": {
+      "type": "http",
+      "url": "https://web.orelynx.com/api/mcp"
+    }
+  }
+}

@@ -1,25 +1,21 @@
 {
   "name": "orelynx",
-  "displayName": "OreLynx",
-  "version": "1.0.0",
-  "description": "Audit exploration sample chain-of-custody and QA/QC logs, organize mining tenure and HSE/ESG obligations, and build operational readiness scorecards using OreLynx evidence-first workflows.",
+  "version": "1.1.0",
+  "description": "Connect Claude to OreLynx via OAuth 2.1 Remote MCP (13 single-tenant FORCE RLS tools) plus mining compliance, sample chain-of-custody, and ESG governance skills.",
   "author": {
     "name": "OreLynx",
     "url": "https://www.orelynx.com"
   },
-  "license": "MIT",
-  "icon": ".claude-plugin/icon.png",
   "homepage": "https://www.orelynx.com",
   "repository": "https://github.com/amitcis-droid/orelynx-claude-plugin",
-  "documentationUrl": "https://www.orelynx.com/platform/",
-  "supportUrl": "https://www.orelynx.com/contact/",
-  "privacyPolicyUrl": "https://www.orelynx.com/privacy/",
-  "termsOfServiceUrl": "https://www.orelynx.com/terms/",
+  "license": "MIT",
   "keywords": [
+    "orelynx",
     "mining",
-    "qaqc",
-    "chain-of-custody",
+    "geology",
     "esg",
-    "geology"
+    "compliance",
+    "mcp",
+    "chain-of-custody"
   ]
 }
